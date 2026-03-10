@@ -9,3 +9,5 @@ Hiraeth is a lightweight, community-oriented journaling platform inspired by the
 - **Theming engine** for total aesthetic control
 - **Chronological discovery** to find new voices
 - **Markdown-based editor** for seamless writing
+
+_Maybe no one has to understand you, maybe we are alike_
